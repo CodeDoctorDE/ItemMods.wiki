@@ -1,0 +1,2 @@
+- First, download my plugin :)
+- I have a sample texture pack for you where I create an example ruby ore.
