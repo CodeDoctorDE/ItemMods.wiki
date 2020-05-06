@@ -1,10 +1,16 @@
 1. First, download my plugin :)
 2. I have a sample texture pack for you where I create an example ruby ore: <https://github.com/CodeDoctorDE/ItemMods/raw/master/%C2%A76ItemMods%20Sample%20Texturepack.zip>
 3. Put it as a server resource pack or as normal resourcepack in `%APPDATA%/.minecraft/resourecpacks`
-4. There is a ruby ore. You get it with the command /give @p minecraft:emerald_ore{CustomModelData:1}
+4. There is a ruby ore. You get it with the command `/give @p minecraft:emerald_ore{CustomModelData:1}`
 5. Open the plugin menu with /itemmods
-6. Click on the blocks list item . Then on the knowledge book to create a new item ![point 6 as gif](https://raw.githubusercontent.com/CodeDoctorDE/ItemMods/master/assets/create_block.gif)
-7. After that you give it a name, for example: ruby_ore ![point 7 as gif](https://raw.githubusercontent.com/CodeDoctorDE/ItemMods/master/assets/create_block_name.gif)
+6. Click on the blocks list item . Then on the knowledge book to create a new item 
+   
+   ![point 6 as gif](https://raw.githubusercontent.com/CodeDoctorDE/ItemMods/master/assets/create_block.gif)
+
+7. After that you give it a name, for example: ruby_ore 
+   
+   ![point 7 as gif](https://raw.githubusercontent.com/CodeDoctorDE/ItemMods/master/assets/create_block_name.gif)
+
 8. there is a new item in the list, click it
 9. on the right bottom corner is a barrier, it will be a green dye if you finished
 10. Drag the ruby ore in the barrier slot in the top center barrier item
