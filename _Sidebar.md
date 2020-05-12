@@ -1,2 +1,5 @@
 * 🌍 [Custom blocks](Custom-blocks)
 * 💎 [Custom items](Custom-items)
+* ➕ [Create an addon](Create-addons)
+   * 🌍 [Block templates](Block-templates)
+   * 💎 [Item templates](Item-templates)
