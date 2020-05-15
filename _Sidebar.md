@@ -1,3 +1,4 @@
+* 🏠 [Home](home)
 * 🌍 [Custom blocks](Custom-blocks)
 * 💎 [Custom items](Custom-items)
 * ➕ [Create an addon](Create-addons)
