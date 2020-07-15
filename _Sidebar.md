@@ -1,7 +1,6 @@
 * 🏠 [Home](home)
-* 1.2
-   * 🌍 [Custom blocks](Custom-blocks)
-   * 💎 [Custom items](Custom-items) *coming soon*
+* Older versions
+   * 🌍 [Custom blocks (1.2)](Custom-blocks)
 * 💎 [Custom items](Custom-items-1.3)
 * 🌍 [Custom blocks](Custom-blocks-1.3)
 * 📌 [BetterGui](better-gui)
