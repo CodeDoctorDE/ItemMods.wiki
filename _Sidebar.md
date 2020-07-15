@@ -2,7 +2,8 @@
 * 1.2
    * 🌍 [Custom blocks](Custom-blocks)
    * 💎 [Custom items](Custom-items) *coming soon*
-* 1.3 *coming soon*
+* 💎 [Custom items](Custom-items-3)
+* 🌍 [Custom blocks](Custom-blocks-3)
 * 📌 [BetterGui](better-gui)
 * 📃 [API](api)
 * ➕ [Create an addon](Create-addons)
