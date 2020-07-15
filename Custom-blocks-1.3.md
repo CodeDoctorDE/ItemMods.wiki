@@ -1,1 +1,1 @@
-* First, create a custom item (see [here](custom-items-3)
+* First, create a custom item (see [here](Custom-items-3))
