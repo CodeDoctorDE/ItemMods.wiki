@@ -12,9 +12,9 @@ The latest build can you find [here](https://ci.codemc.io/job/CodeDoctorDE/job/I
 
     <dependencies>
         <dependency>
-            <groupId>org.codemc.worldguardwrapper</groupId>
-            <artifactId>worldguardwrapper</artifactId>
-            <version>1.1.9-SNAPSHOT</version>
+            <groupId>com.github.codedoctorde</groupId>
+            <artifactId>ItemMods</artifactId>
+            <version>1.3.2-SNAPSHOT</version>
         </dependency>
     </dependencies>
    ```
