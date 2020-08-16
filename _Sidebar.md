@@ -4,7 +4,7 @@
 * 👽 [Sample texture pack](sample-texturepack)
 * 💎 [Custom items](Custom-items-1.3)
 * 🌍 [Custom blocks](Custom-blocks-1.3)
-* [Supported Plugins](supported-plugins)
+* ❗ [Supported Plugins](supported-plugins)
 * 📃 [API](api)
 * ➕ [Create an addon](Create-addons)
    * 🌍 [Block templates](Block-templates)
