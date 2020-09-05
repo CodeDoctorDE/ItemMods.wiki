@@ -1,9 +1,11 @@
 * 🏠 [Home](home)
 * Older versions
    * 🌍 [Custom blocks (1.2)](Custom-blocks-1.2-(old))
+   * 💎 [Custom items](Custom-items-1.3)
+   * 🌍 [Custom blocks](Custom-blocks-1.3)
 * 👽 [Sample texture pack](sample-texturepack)
-* 💎 [Custom items](Custom-items-1.3)
-* 🌍 [Custom blocks](Custom-blocks-1.3)
+* 💎 [Custom items](Custom-items-1.4)
+* 🌍 [Custom blocks](Custom-blocks-1.4)
 * ❗ [Supported Plugins](supported-plugins)
 * 📃 [API](api)
 * ➕ [Create an addon](Create-addons)
