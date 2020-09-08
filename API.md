@@ -14,7 +14,7 @@ The latest build can you find [here](https://ci.codemc.io/job/CodeDoctorDE/job/I
         <dependency>
             <groupId>com.github.codedoctorde</groupId>
             <artifactId>ItemMods</artifactId>
-            <version>1.3.2-SNAPSHOT</version>
+            <version>1.4-SNAPSHOT</version>
         </dependency>
     </dependencies>
    ```
