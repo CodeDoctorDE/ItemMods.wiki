@@ -5,4 +5,4 @@ __Supported by the author itself__
 * 🚀 [Custom Ore Generator](/DerFrZocker/Custom-Ore-Generator/wiki/ItemMods)
 
 __Supported by me__
-* 📌 [BetterGui](better-gui)
+* 📌 [BetterGui](bettergui)
