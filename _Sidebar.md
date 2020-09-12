@@ -11,6 +11,7 @@
 * 🌍 [Custom blocks](Custom-blocks-1.4)
 * ❗ [Supported Plugins](supported-plugins)
 * 📃 [API](api)
+* 💼 [Addons](addons)
 * ➕ [Create an addon](Create-addons)
    * 🌍 [Block templates](Block-templates)
    * 💎 [Item templates](Item-templates)
