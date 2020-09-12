@@ -12,12 +12,12 @@
 * 👽 [Sample texture pack](sample-texturepack)
 * 💎 [Custom items](Custom-items-1.4)
 * 🌍 [Custom blocks](Custom-blocks-1.4)
+* 💼 [Addons](addons)
 * ❗ [Supported Plugins](supported-plugins)
 
 ## For developers
 
 * 📃 [API](api)
-* 💼 [Addons](addons)
 * ➕ [Create an addon](Create-addons)
    * 🌍 [Block templates](Block-templates)
    * 💎 [Item templates](Item-templates)
