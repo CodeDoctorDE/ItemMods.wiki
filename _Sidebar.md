@@ -1,4 +1,7 @@
 * 🏠 [Home](home)
+
+## For users
+
 * Older versions
    * 1.2
       * 🌍 [Custom blocks](Custom-blocks-1.2-(old))
@@ -10,6 +13,9 @@
 * 💎 [Custom items](Custom-items-1.4)
 * 🌍 [Custom blocks](Custom-blocks-1.4)
 * ❗ [Supported Plugins](supported-plugins)
+
+## For developers
+
 * 📃 [API](api)
 * 💼 [Addons](addons)
 * ➕ [Create an addon](Create-addons)
