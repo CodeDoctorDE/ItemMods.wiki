@@ -1,4 +1,3 @@
-coming soon
 * First, open the items menu and click on create:
 
    ![Items Gui --> Create](https://github.com/CodeDoctorDE/ItemMods/blob/master/assets/create_item.gif?raw=true)
