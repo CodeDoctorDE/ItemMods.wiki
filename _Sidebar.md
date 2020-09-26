@@ -1,7 +1,7 @@
 * 🏠 [Home](home)
 
 ***
-### For users
+**For users**
 
 * Older versions
    * 1.2
@@ -17,7 +17,7 @@
 * ❗ [Supported Plugins](supported-plugins)
 
 ***
-### For developers
+**For developers**
 
 * 📃 [API](api)
 * ➕ [Create an addon](Create-addons)
