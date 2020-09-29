@@ -1,2 +1,5 @@
 Welcome to the ItemMods wiki!
-To get a tutorial how you can create a new block, click [here](Custom-blocks)
+## Resource Pages:
+* [SpigotMC](https://www.spigotmc.org/resources/72461/) 
+* [Polymart](https://polymart.org/resource/15)
+* [Songoda](https://songoda.com/marketplace/product/162)
