@@ -1,4 +1,5 @@
 * 🏠 [Home](home)
+* 🖊 [Contributing](https://github.com/CodeDoctorDE/ItemMods/tree/master/CONTRIBUTING.md)
 
 ***
 **Older versions**
