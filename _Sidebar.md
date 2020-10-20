@@ -1,5 +1,4 @@
 * 🏠 [Home](home)
-* 🖊 [Contributing](https://github.com/CodeDoctorDE/ItemMods/tree/master/CONTRIBUTING.md)
 
 ***
 **Older versions**
@@ -23,6 +22,7 @@
 **For developers**
 
 * 📃 [API](api)
+* 🖊 [Contributing](https://github.com/CodeDoctorDE/ItemMods/tree/master/CONTRIBUTING.md)
 * ➕ [Create an addon](Create-addons)
    * 🌍 [Block templates](Block-templates)
    * 💎 [Item templates](Item-templates)
