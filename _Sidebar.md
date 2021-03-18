@@ -22,7 +22,7 @@
 **For developers**
 
 * 📃 [API](api)
-* 🖊 [Contributing](https://github.com/CodeDoctorDE/ItemMods/tree/master/CONTRIBUTING.md)
+* 🖊 [Contributing](https://github.com/CodeDoctorDE/ItemMods/tree/develop/CONTRIBUTING.md)
 * ➕ [Create an addon](Create-addons)
    * 🌍 [Block templates](Block-templates)
    * 💎 [Item templates](Item-templates)
