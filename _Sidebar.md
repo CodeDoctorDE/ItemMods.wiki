@@ -1,3 +1,5 @@
+**This wiki is outdated. Please use [the new documentation](https://itemmods.linwood.dev).**
+
 * 🏠 [Home](home)
 
 ***
