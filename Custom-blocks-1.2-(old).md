@@ -5,11 +5,11 @@
 5. Open the plugin menu with /itemmods
 6. Click on the blocks list item . Then on the knowledge book to create a new item 
    
-   ![point 6 as gif](https://raw.githubusercontent.com/CodeDoctorDE/ItemMods/master/assets/create_block.gif)
+   ![point 6 as gif](https://raw.githubusercontent.com/CodeDoctorDE/ItemMods/1.x/assets/create_block.gif)
 
 7. After that you give it a name, for example: ruby_ore 
    
-   ![point 7 as gif](https://raw.githubusercontent.com/CodeDoctorDE/ItemMods/master/assets/create_block_name.gif)
+   ![point 7 as gif](https://raw.githubusercontent.com/CodeDoctorDE/ItemMods/1.x/assets/create_block_name.gif)
 
 8. there is a new item in the list, click it
 9. on the right bottom corner is a barrier, it will be a green dye if you finished
